@@ -1,0 +1,100 @@
+{
+  "01": [
+    {
+      "src": "https://www.retail.ru/upload/medialibrary/a09/lk6b9mwmb0ds292zxqg81mdhrdbbyznh/pastedImage.png",
+      "type": "external-screen-preview",
+      "caption": "Кандидат для сверки: три экрана квиза по подбору парфюма в публикации Retail.ru.",
+      "sourceUrl": "https://www.retail.ru/news/set-zolotoe-yabloko-zapustila-ii-servis-podbora-parfyuma-po-emotsiyam-5-noyabrya-2026-284056/",
+      "alt": "Три опубликованных экрана квиза «Золотого Яблока»: вопрос, ответ и подборка ароматов.",
+      "placement": "after:0"
+    }
+  ],
+  "02": [
+    {
+      "src": "https://clarity.microsoft.com/blog/wp-content/uploads/2026/11/Agentic-Analytics-dash-1024x859.png",
+      "type": "external-screen-preview",
+      "caption": "Кандидат для сверки: панель Agent Activity из анонса Microsoft Clarity.",
+      "sourceUrl": "https://clarity.microsoft.com/blog/clarity-connects-agents-llms-people/",
+      "alt": "Опубликованный демонстрационный экран панели Agent Activity Microsoft Clarity.",
+      "placement": "after:0"
+    }
+  ],
+  "03": [
+    {
+      "src": "https://about.ads.microsoft.com/adobe/dynamicmedia/deliver/dm-aid--a3654241-35d9-46c1-8604-d9abc2c9549e/pub-bodyimage-91130-844x693.png?preferwebp=true&quality=85",
+      "type": "external-screen-preview",
+      "caption": "Кандидат для сверки: настройки правил рекламного текста в Microsoft Advertising.",
+      "sourceUrl": "https://about.ads.microsoft.com/en/blog/post/october-2026/build-steer-and-measure-your-campaigns-with-ai-whats-new-in-microsoft-advertising-this-october",
+      "alt": "Опубликованный экран настройки правил для текста объявлений Microsoft Advertising.",
+      "placement": "after:1"
+    }
+  ],
+  "04": [
+    {
+      "src": "https://corporate.walmart.com/content/dam/corporate/images/newsroom/2026/10/sparky-expansion/sweater-stain-help.webp",
+      "type": "external-screen-preview",
+      "caption": "Кандидат для сверки: помощь Sparky по фотографии.",
+      "sourceUrl": "https://corporate.walmart.com/news/2026/10/sparky-shopping-assistant-expansion",
+      "alt": "Опубликованный экран Walmart Sparky с примером помощи по фотографии.",
+      "placement": "after:0"
+    },
+    {
+      "src": "https://corporate.walmart.com/content/dam/corporate/images/newsroom/2026/10/sparky-expansion/notes-to-cart.webp",
+      "type": "external-screen-preview",
+      "caption": "Кандидат для сверки: перенос списка покупок в корзину Sparky.",
+      "sourceUrl": "https://corporate.walmart.com/news/2026/10/sparky-shopping-assistant-expansion",
+      "alt": "Опубликованный экран Walmart Sparky с примером преобразования списка покупок в корзину.",
+      "placement": "after:0"
+    }
+  ],
+  "13": [
+    {
+      "src": "https://just-ai.com/wp-content/uploads/2026/11/jf-holst-moda.webp",
+      "type": "external-screen-preview",
+      "caption": "Кандидат для сверки: холст Jay Flow с цепочкой кадров.",
+      "sourceUrl": "https://just-ai.com/jay-flow/",
+      "alt": "Опубликованный холст Jay Flow с цепочкой кадров и связанными материалами.",
+      "placement": "after:1"
+    }
+  ],
+  "15": [
+    {
+      "src": "https://developers.google.com/static/search/blog/images/san-genai-web-fullnav.png",
+      "type": "external-screen-preview",
+      "caption": "Кандидат для сверки: демонстрационный экран отчёта о генеративном поиске в Search Console.",
+      "sourceUrl": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "alt": "Опубликованный демонстрационный экран Search Console с метриками генеративного поиска.",
+      "placement": "after:0"
+    }
+  ],
+  "17": [
+    {
+      "src": "https://images.ctfassets.net/inb32lme5009/7fYOMEKoxF90N6df0DKM34/fd9bdfecc8b9813d4eb419d78430f95f/Snap_Ad_Assistant_revision.png?fm=webp&h=800&q=85",
+      "type": "external-screen-preview",
+      "caption": "Кандидат для сверки: диалог Smart Assistant в Snapchat Ads Manager.",
+      "sourceUrl": "https://forbusiness.snapchat.com/blog/snap-smart-assistant-now-available-globally",
+      "alt": "Опубликованный демонстрационный экран диалога Smart Assistant в Snapchat Ads Manager.",
+      "placement": "after:1"
+    }
+  ],
+  "20": [
+    {
+      "src": "https://corp.vkcdn.ru/media_s3/corp-site-prod/public_mixed_content/media/2026/12/02/neiropoisk.png",
+      "type": "external-screen-preview",
+      "caption": "Кандидат для сверки: два примера блока «Контекст» в проектах Mail.",
+      "sourceUrl": "https://vk.company.ru/ru/press/releases/12572/",
+      "alt": "Опубликованное изображение с двумя примерами ИИ-блока «Контекст» в проектах Mail.",
+      "placement": "after:1"
+    }
+  ],
+  "28": [
+    {
+      "src": "https://avatars.mds.yandex.net/get-adv/50995/2a000001a206f1548fe518ff08e130a26f37/webp_3840w_100q",
+      "type": "external-screen-preview",
+      "caption": "Кандидат для сверки: переключатель режимов «Статичное» и «Живое» в ПромоСтраницах.",
+      "sourceUrl": "https://b2b.yandex.ru/adv/news/ozhivlenie-izobrazhenij-v-promostranicah",
+      "alt": "Опубликованный экран редактора ПромоСтраниц с переключателем «Статичное» и «Живое».",
+      "placement": "after:1"
+    }
+  ]
+}
